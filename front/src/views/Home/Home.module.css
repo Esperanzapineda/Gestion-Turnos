@@ -1,0 +1,44 @@
+.homeContainer{
+    margin-top: 70px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.bienvenidos,
+.slogan{
+    margin: 70px 30px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    padding: 20px;
+    border: 2px solid #f3f3f7;
+    text-align: center;
+}
+
+.separador{
+    width: 1px;
+    background-color: #0a0909;
+    height: 700px;
+}
+
+.banky{
+    margin: 20px auto;
+    width: 45rem;
+    height: 30rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.footer{
+    background-color: #b3e2c4;  
+    padding: 10px; 
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.divFooter{
+    text-align: center; 
+    padding-top: 10px; 
+    margin-top: 10px;
+    border-top: 2px solid rgba(160, 137, 137, 0.2); 
+    font-size: 0.8em;
+    color: #0a0909;
+}

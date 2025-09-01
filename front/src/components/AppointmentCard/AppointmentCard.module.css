@@ -1,0 +1,31 @@
+.appointmentCardContainer{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    border: 1px solid #040c7e;
+    padding: 10px;
+    border-radius: 20px;
+    height: fit-content;
+}
+
+.appointmentCardContainer > span {
+    width: fit-content;
+    padding: 8px;
+    border-radius: 20px;
+}
+
+.active{
+    background-color: #40e1a4;
+}
+.cancelled{
+    background-color: #d72a2a;
+}
+
+.appointmentCardContainer > button{
+    background: #a5dce5;
+    border: 0;
+    border-radius: 5px;
+    padding: 10px 0;
+    cursor: pointer;
+
+}

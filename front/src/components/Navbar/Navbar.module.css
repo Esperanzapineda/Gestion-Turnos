@@ -1,0 +1,53 @@
+.header{
+    box-sizing: border-box;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 70px;
+    width: 100%;
+    font-weight: bold;
+    color: white;
+    padding: 0 40px;
+    background: linear-gradient(270deg, #4facfe, #95d6da, #b3e2c4);
+    background-size: 800% 800%;
+    animation: moveGradient 20s ease infinite;
+}
+
+.header img {
+    height: 60px; 
+    width: auto;
+    border-radius: 50px;
+}
+
+@keyframes moveGradient {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+.header > h2{
+    color: #273746;
+    font-size: 50px;
+}
+
+.navLinks{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.navLinks > li > a{
+    text-decoration: none;
+    color:  #273746;
+    font-weight: bold;
+}
